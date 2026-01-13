@@ -1,4 +1,4 @@
-# high-performance-kernel-research
+# High Performance Kernel Research
 Technical Deep Dive: Custom Kernel Configuration
 
 File .config yang tersedia merupakan hasil eksperimen pada sistem Linux (CachyOS) yang dioptimasi untuk skenario high-throughput dan ultra-low latency.
