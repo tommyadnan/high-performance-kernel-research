@@ -1,18 +1,18 @@
-# High Performance Kernel Research
-Technical Deep Dive: Custom Kernel Configuration
+# High Performance Kernel Research  
+**Technical Deep Dive: Custom Kernel Configuration**
 
-File .config yang tersedia merupakan hasil eksperimen pada sistem Linux (CachyOS) yang dioptimasi untuk skenario high-throughput dan ultra-low latency.
+The provided `.config` file is the result of experiments on the Linux (CachyOS) system, optimized for high-throughput and ultra-low latency scenarios.  
 
-Core Optimizations:
-- BORE Scheduler (Burst Oriented Response Enhancer): Implementasi penjadwalan CPU yang dioptimasi untuk menjaga responsivitas sistem di bawah beban kerja berat, selaras dengan pengalaman saya dalam mengelola alur kerja high-traffic di Astra International.
-- LTO (Link Time Optimization): Mengaktifkan optimasi di seluruh unit kompilasi untuk menghasilkan binary kernel yang lebih efisien, bertujuan meminimalkan beban server dan meningkatkan efisiensi eksekusi.
-- Architecture-Specific Tuning: Konfigurasi yang disesuaikan untuk instruksi prosesor spesifik guna mencapai performa maksimal, mencerminkan pendekatan problem solving analitis saya.
+## Core Optimizations
+- **BORE Scheduler (Burst Oriented Response Enhancer):** CPU scheduling implementation optimized to maintain system responsiveness under heavy workloads, aligned with my experience managing high-traffic workflows at Astra International.  
+- **LTO (Link Time Optimization):** Enabled cross-unit compilation optimization to produce more efficient kernel binaries, reducing server load and improving execution efficiency.  
+- **Architecture-Specific Tuning:** Customized configuration for processor-specific instructions to achieve maximum performance, reflecting my analytical problem-solving approach.  
 
-Professional Relevancy
-Pengalaman riset ini memperkuat rekam jejak saya sebagai Software Engineer & Data Specialist:
-- Optimasi Latensi: Melanjutkan keberhasilan saya dalam mengurangi latensi portal sebesar 10% di Astra.
-- Efisiensi Sistem: Menerapkan prinsip refaktorisasi sistem pada level kernel untuk mengurangi beban sumber daya, serupa dengan efisiensi 7% yang saya capai pada lingkungan enterprise.
-- Analisis Data: Memahami bagaimana optimasi sistem dasar mempengaruhi performa model prediktif seperti LSTM yang menjadi keahlian saya dalam Data Science.
+## Professional Relevance
+This research strengthens my track record as a Software Engineer & Data Specialist:  
+- **Latency Optimization:** Extending my success in reducing portal latency by 10% at Astra.  
+- **System Efficiency:** Applying system refactoring principles at the kernel level to reduce resource overhead, similar to the 7% efficiency gains I achieved in enterprise environments.  
+- **Data Analysis:** Understanding how low-level system optimization impacts predictive models such as LSTM, a core area of my expertise in Data Science.  
 
-Verified Achievement
-Riset ini merupakan kelanjutan dari dasar pemodelan matematis dan logika kompetitif saya, termasuk prestasi di Mathematical Contest in Modeling (MCM) dan Juara 1 OSN Komputer.
+## Verified Achievement
+This research builds upon my foundation in mathematical modeling and competitive logic, including recognition as a **Successful Participant in the Mathematical Contest in Modeling (MCM)** and **1st Place Winner in the National Computer Olympiad (OSN Komputer)**.  
